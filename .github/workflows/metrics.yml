@@ -1,4 +1,3 @@
-
 name: Metrics
 
 on:
@@ -15,7 +14,7 @@ jobs:
 
     steps:
       - name: General & Habits
-        uses: lowlighter/metrics@latest
+        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master, 2026-10-16
         with:
           filename: general.svg
           token: ${{ secrets.TOKEN }}
@@ -43,7 +42,7 @@ jobs:
           plugin_habits_charts: yes
 
       - name: Achievements
-        uses: lowlighter/metrics@latest
+        uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master, 2026-10-16
         with:
           filename: achievements.svg
           token: ${{ secrets.TOKEN }}
