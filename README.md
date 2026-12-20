@@ -1,39 +1,29 @@
-<div align="center">
+# 👋 Hi, I'm Muhammad 
 
-# 👨‍💻 Muhammad Yoqubjonov
+### AI Engineer in progress 🚀
 
-### `AI Engineer in progress...`
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Artificial+Intelligence;Machine+Learning;Building+AI+Projects;Learning+by+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=500\&lines=Artificial+Intelligence;Machine+Learning;Building+AI+Projects;Learning+by+Building)" /> \</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%F0%9F%A4%96;Full-Stack+Development+%F0%9F%92%BB;Building+things+that+actually+work+%F0%9F%9A%80;Learning+by+building+%E2%9A%A1" />
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-yakubov45-181717?style=for-the-badge&logo=github)](https://github.com/yakubov45)
-
-</div>
+\<p align="center">   \<a href="[https://github.com/yakubov45](https://github.com/yakubov45)">     \<img src="[https://img.shields.io/badge/GitHub-yakubov45-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-yakubov45-181717?style=flat-square\&logo=github)" />   \</a> \</p>
 
 ---
 
-## 🧠 `whoami`
+### 🧠 About Me
 
-```python
-class Developer:
-    name = "Muhammad Yoqubjonov"
-    role = "AI Engineer"
-    university = "PDP University"
-    
-    interests = [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Deep Learning",
-        "Computer Vision",
-        "AI Agents",
-        "Full-Stack Development"
-    ]
-```
+I'm a Computer Science student at **PDP University**, interested in building practical AI-powered applications.
 
-<div align="center">
-  <a href="https://github.com/yakubov45">
-    <img width="800" src="https://raw.githubusercontent.com/yakubov45/yakubov45/refs/heads/main/general.svg" alt="GitHub Metrics">
-  </a>
-</div>
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🧠 Learning Deep Learning and LLMs
+- 👁️ Interested in Computer Vision and AI Agents
+- 💻 Building Full-Stack applications
+- 🚀 Learning through real-world projects
+
+### 🎯 Current Focus
+
+**AI Engineering · Machine Learning · LLM Development**
+
+---
+
+\<p align="center">
+&#x20; \<i>Learn. Build. Improve. Repeat.\</i>
+\</p>
