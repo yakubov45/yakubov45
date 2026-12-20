@@ -1,4 +1,4 @@
-<h1 align="center">Muhammad Yoqubjonov</h1>
+<h1 align="center">Muhammad</h1>
 
 <p align="center">
   <b>AI Engineer in progress</b> · Computer Science student at <b>PDP University</b>
